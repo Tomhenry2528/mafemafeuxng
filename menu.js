@@ -81,3 +81,23 @@ document.addEventListener("click", e => {
   }
   renderCart();
 });
+const LINE_ID = "@myavocado"; // เปลี่ยนเป็น Basic ID ของร้านคุณ (ต้องมี @)
+
+document.getElementById("order").addEventListener("click", () => {
+  const names = Object.keys(cart);
+  if (names.length === 0) {
+    alert("กรุณาเลือกเมนูก่อน");
+    return;
+  }
+  let total = 0;
+  let text = "สวัสดีครับ ขอสั่งอาหารดังนี้\n";
+  names.forEach(name => {
+    const item = allItems.find(i => i.name === name);
+    const sum = item.price * cart[name];
+    total += sum;
+    text += `- ${name} x ${cart[name]} = ${sum} บาท\n`;
+  });
+  text += `รวมทั้งหมด ${total} บาท`;
+  const url = `https://line.me/R/oaMessage/${encodeURIComponent(LINE_ID)}/?${encodeURIComponent(text)}`;
+  window.open(url, "_blank");
+});
