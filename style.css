@@ -37,3 +37,11 @@ p {
   background: #4c3a9e;
   transform: scale(1.08);
 }
+.item {
+  text-align: left;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+.item small {
+  color: #777;
+}
