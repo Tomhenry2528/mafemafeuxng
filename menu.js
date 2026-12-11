@@ -81,7 +81,7 @@ document.addEventListener("click", e => {
   }
   renderCart();
 });
-const LINE_ID = "@myavocado"; // เปลี่ยนเป็น Basic ID ของร้านคุณ (ต้องมี @)
+const LINE_ID = "@1141twomg"; // เปลี่ยนเป็น Basic ID ของร้านคุณ (ต้องมี @)
 
 document.getElementById("order").addEventListener("click", () => {
   const names = Object.keys(cart);
