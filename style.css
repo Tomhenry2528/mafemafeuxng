@@ -54,3 +54,34 @@ p {
   border-radius: 999px;
   font-size: 1rem;
 }
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.item .info { flex: 1; }
+.price { color: #4c3a9e; font-weight: bold; }
+.add, .plus, .minus {
+  border: none;
+  background: #667eea;
+  color: white;
+  border-radius: 999px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+.cart-total {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: right;
+}
